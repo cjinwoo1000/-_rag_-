@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>캐릭터별 기술 목록 - 철권 8 RAG</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="top-header">
+      <h1>철권 8 캐릭터별 기술 목록</h1>
+      <nav class="nav-links">
+        <a href="/" class="nav-link">1. 상성 판정</a>
+        <a href="/moves" class="nav-link active">2. 캐릭터별 기술 목록</a>
+      </nav>
+    </header>
+
+    <!-- 캐릭터 선택 & 검색 필터 -->
+    <section class="box">
+      <div class="section-title-row">
+        <div class="section-title">캐릭터 선택</div>
+        <span id="moveCountBadge" class="count-badge">불러오는 중...</span>
+      </div>
+      <div id="characterTabs" class="char-tabs"></div>
+
+      <div class="search-wrap">
+        <label for="moveSearchInput">선택한 캐릭터 내 기술명 / 커맨드 검색</label>
+        <input
+          type="text"
+          id="moveSearchInput"
+          placeholder="예: Electric Wind God Fist, Deathfist, f,n,d,df+2, 1,2..."
+        />
+      </div>
+    </section>
+
+    <!-- 캐릭터별 기술 이름 및 프레임 표 -->
+    <section class="box">
+      <div class="section-title-row">
+        <div id="selectedCharTitle" class="section-title">기술 목록</div>
+        <span id="copyNotice" class="copy-notice"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="moves-table">
+          <thead>
+            <tr>
+              <th>기술명</th>
+              <th>커맨드</th>
+              <th>판정</th>
+              <th>발동</th>
+              <th>가드 시</th>
+              <th>히트 시</th>
+              <th>특수 속성</th>
+            </tr>
+          </thead>
+          <tbody id="movesTableBody">
+            <tr>
+              <td colspan="7" class="placeholder-text">기술 데이터를 불러오는 중입니다...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/moves.js"></script>
+</body>
+</html>

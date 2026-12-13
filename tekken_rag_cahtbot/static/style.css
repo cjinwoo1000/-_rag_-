@@ -1,0 +1,279 @@
+:root {
+  --bg: #0f131a;
+  --card: #171d27;
+  --sub: #202836;
+  --border: #2e384b;
+  --red: #e63946;
+  --blue: #3b82f6;
+  --gold: #f59e0b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --error: #fca5a5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  padding: 28px 16px 60px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--muted);
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: all 0.15s ease;
+}
+
+.nav-link:hover {
+  color: var(--text);
+  border-color: var(--blue);
+}
+
+.nav-link.active {
+  background-color: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.box {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.section-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.section-title-row .section-title {
+  margin-bottom: 0;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"] {
+  width: 100%;
+  background-color: var(--sub);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--text);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: var(--blue);
+}
+
+.row-inline {
+  display: flex;
+  gap: 10px;
+}
+
+.row-inline input[type="text"] {
+  flex: 1;
+}
+
+button {
+  background-color: var(--red);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* 1페이지: 최종 판정 영역 */
+.judgment-box {
+  border-left: 5px solid var(--gold);
+}
+
+.summary-text {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--gold);
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.analysis-text {
+  font-size: 0.95rem;
+  color: #e2e8f0;
+  white-space: pre-line;
+  line-height: 1.75;
+}
+
+.placeholder-text {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.error-text {
+  color: var(--error);
+  font-size: 0.93rem;
+}
+
+/* 2페이지: 캐릭터 선택 탭 및 기술 표 */
+.count-badge {
+  font-size: 0.82rem;
+  color: var(--muted);
+  background-color: var(--sub);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 3px 10px;
+}
+
+.copy-notice {
+  font-size: 0.82rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.char-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.char-tab {
+  background-color: var(--sub);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 14px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.char-tab:hover {
+  border-color: var(--blue);
+}
+
+.char-tab.active {
+  background-color: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.search-wrap {
+  margin-top: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.moves-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.moves-table th,
+.moves-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 10px;
+  text-align: left;
+}
+
+.moves-table th {
+  background-color: var(--sub);
+  color: var(--muted);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.move-row {
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.move-row:hover {
+  background-color: rgba(59, 130, 246, 0.12);
+}
+
+.move-name-cell {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.cmd-cell {
+  font-family: monospace;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.props-cell {
+  color: #93c5fd;
+  font-size: 0.83rem;
+}
